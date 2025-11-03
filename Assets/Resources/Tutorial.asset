@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 228ea2c7be0c23d468affe15f7efecf9, type: 3}
+  m_Name: Tutorial
+  m_EditorClassIdentifier: 
+  NodeLinks:
+  - BaseNodeGuid: 1c20203a-61a0-4635-97f1-9fb9e3616034
+    PortName: Next
+    TargetNodeGuid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
+  - BaseNodeGuid: 42efebf8-5b8e-4921-87a4-66feb9f2f3fe
+    PortName: OK, what else you can share with me?
+    TargetNodeGuid: 22c02b66-4e57-4c84-b550-9d847f148d22
+  - BaseNodeGuid: 22c02b66-4e57-4c84-b550-9d847f148d22
+    PortName: Anything else?
+    TargetNodeGuid: bd948d18-eacc-4748-a8a2-240b203f0bf2
+  - BaseNodeGuid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
+    PortName: Yes
+    TargetNodeGuid: 42efebf8-5b8e-4921-87a4-66feb9f2f3fe
+  - BaseNodeGuid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
+    PortName: No
+    TargetNodeGuid: 2b149a77-652d-4a8f-854b-a78467c8b462
+  DialogueNodeData:
+  - Guid: 2b149a77-652d-4a8f-854b-a78467c8b462
+    DialogueText: So just try not to die)
+    Position: {x: 824, y: 229.6}
+  - Guid: 42efebf8-5b8e-4921-87a4-66feb9f2f3fe
+    DialogueText: OK buddy, if you are not newbie in games you shold know that you
+      can move with WASD buttons or arrow keys
+    Position: {x: 824, y: -23.199999}
+  - Guid: 22c02b66-4e57-4c84-b550-9d847f148d22
+    DialogueText: Also you have an inventory, you can open it by pressing "I", here
+      you can hold your items but for now in game we have only health potions(((
+      Use them with right mouse click
+    Position: {x: 1618.4, y: 54.4}
+  - Guid: bd948d18-eacc-4748-a8a2-240b203f0bf2
+    DialogueText: Yes, a little about combat. You can fight with using Space bar
+      or left mouse click. You need to know that you and enemy attack only in direction
+      you look. So if you good enough you can try to bait enemy on attack and move
+      to sides to dodge his attack)
+    Position: {x: 2786.4, y: 54.4}
+  - Guid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
+    DialogueText: Hi man I'm your instructor in this awesome world! You want a little
+      tutorial?
+    Position: {x: 248.8, y: 94.4}
