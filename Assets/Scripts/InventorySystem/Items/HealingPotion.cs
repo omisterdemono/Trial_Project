@@ -8,7 +8,7 @@ namespace InventorySystem
     {
         public int HealAmount = 10;
 
-        public override string Description { get => base.Description + "\nYou really need description for this item?"; set => base.Description = value; }
+        public override string Description { get => base.Description + "\nDo you really need description for this item?"; set => base.Description = value; }
         public override void Use()
         {
             base.Use();
