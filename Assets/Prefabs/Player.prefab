@@ -741,6 +741,7 @@ MonoBehaviour:
   _animationEventsHandler: {fileID: 0}
   _damageCollider: {fileID: 3763145828939931471}
   _meleeAttackCollider: {fileID: 2845103137555454422}
+  _particleSystemPrefab: {fileID: 8194778797020647454, guid: e9ef7f3b07ad3c0408e66339d9e106d6, type: 3}
   _attackCooldown: 2
   _attackDistanceModifier: 0.5
   _damageAmount: 20

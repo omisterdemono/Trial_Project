@@ -12,8 +12,10 @@ namespace InventorySystem
         public ItemType itemType;
         public bool isStackable;
         public int maxStack = 99;
-        public string description;
+        [SerializeField] private string description;
         public bool isUsable;
+
+        public virtual string Description { get => description; set => description = value; }
 
         public virtual void Use()
         {

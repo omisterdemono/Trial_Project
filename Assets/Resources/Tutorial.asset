@@ -17,7 +17,7 @@ MonoBehaviour:
     PortName: Next
     TargetNodeGuid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
   - BaseNodeGuid: 42efebf8-5b8e-4921-87a4-66feb9f2f3fe
-    PortName: OK, what else you can share with me?
+    PortName: OK, what else can you share with me?
     TargetNodeGuid: 22c02b66-4e57-4c84-b550-9d847f148d22
   - BaseNodeGuid: 22c02b66-4e57-4c84-b550-9d847f148d22
     PortName: Anything else?
@@ -33,21 +33,21 @@ MonoBehaviour:
     DialogueText: So just try not to die)
     Position: {x: 824, y: 229.6}
   - Guid: 42efebf8-5b8e-4921-87a4-66feb9f2f3fe
-    DialogueText: OK buddy, if you are not newbie in games you shold know that you
-      can move with WASD buttons or arrow keys
+    DialogueText: OK buddy, if you are not a newbie in games, you should know that
+      you can move with WASD buttons or arrow keys.
     Position: {x: 824, y: -23.199999}
   - Guid: 22c02b66-4e57-4c84-b550-9d847f148d22
-    DialogueText: Also you have an inventory, you can open it by pressing "I", here
-      you can hold your items but for now in game we have only health potions(((
-      Use them with right mouse click
+    DialogueText: Also, you have an inventory. You can open it by pressing "I". Here
+      you can hold your items, but for now in the game we have only health potions(((
+      Use them with right mouse click.
     Position: {x: 1618.4, y: 54.4}
   - Guid: bd948d18-eacc-4748-a8a2-240b203f0bf2
-    DialogueText: Yes, a little about combat. You can fight with using Space bar
-      or left mouse click. You need to know that you and enemy attack only in direction
-      you look. So if you good enough you can try to bait enemy on attack and move
-      to sides to dodge his attack)
+    DialogueText: Yes, a little about combat. You can fight using the Space bar or
+      left mouse click. You need to know that you and the enemy attack only in the
+      direction you look. So if you are good enough, you can try to bait the enemy
+      to attack and move to the sides to dodge his attack)
     Position: {x: 2786.4, y: 54.4}
   - Guid: 3dd44f94-a7b7-49da-b695-43d434b4f1e9
-    DialogueText: Hi man I'm your instructor in this awesome world! You want a little
+    DialogueText: Hi man, I'm your instructor in this awesome world! Wanna a little
       tutorial?
     Position: {x: 248.8, y: 94.4}

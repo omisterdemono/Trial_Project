@@ -25,7 +25,7 @@ namespace InventorySystem.UI
         {
             _tooltipPanel.SetActive(true);
             _nameText.text = item.itemName;
-            _descText.text = item.description;
+            _descText.text = item.Description;
             Vector2 mousePos = Mouse.current.position.ReadValue();
 
             Vector2 clampedPos = mousePos;

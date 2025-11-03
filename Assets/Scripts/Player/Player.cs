@@ -3,7 +3,7 @@ using CombatSystem;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Player
+namespace PlayerRelated
 {
     [RequireComponent(typeof(MeleeCombatComponent), typeof(MovementComponent))]
     public class Player : MonoBehaviour

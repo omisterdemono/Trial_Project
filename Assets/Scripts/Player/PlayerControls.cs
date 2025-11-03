@@ -2,7 +2,7 @@ using Common;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Player
+namespace PlayerRelated
 {
     [RequireComponent(typeof(MovementComponent))]
     public class PlayerControls : MonoBehaviour
