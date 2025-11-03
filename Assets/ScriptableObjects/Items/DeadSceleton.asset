@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: Dead Sceleton
   icon: {fileID: -1891625820773287384, guid: 576f7d22d9ab9504995914aaa9fa3ca7, type: 3}
-  itemType: 0
-  isStackable: 1
-  maxStack: 5
-  description: Just dead Sceleton
-  isUsable: 1
+  itemType: 3
+  isStackable: 0
+  maxStack: 1
+  description: Just dead Sceleton or maybe just Sceleton
+  isUsable: 0
